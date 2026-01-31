@@ -1,0 +1,69 @@
+'use client';
+
+import React from 'react';
+import Navigation from '@/components/Navigation';
+
+export default function WorkshopsPage() {
+  const types = [
+    { type: 'One-day intensive', duration: '6-8 hours' },
+    { type: 'Weekend workshop', duration: '2 days' },
+    { type: 'Photo tour', duration: 'Multi-day' },
+    { type: 'Retreat', duration: 'Week+' }
+  ];
+
+  const topics = [
+    { topic: 'Portrait lighting', level: 'Intermediate' },
+    { topic: 'Landscape', level: 'All levels' },
+    { topic: 'Street photography', level: 'All levels' },
+    { topic: 'Studio techniques', level: 'Intermediate' }
+  ];
+
+  const tips = [
+    'Match your level',
+    'Check instructor credentials',
+    'Read reviews first',
+    'Small groups better',
+    'Bring charged batteries',
+    'Take notes',
+    'Ask questions',
+    'Practice immediately after'
+  ];
+
+  return (
+    <div className="min-h-screen bg-gray-900 text-white">
+      <Navigation />
+      <main className="container mx-auto px-4 py-8">
+        <h1 className="text-4xl font-bold mb-2">🎓 Workshops</h1>
+        <p className="text-gray-400 mb-8">Hands-on learning</p>
+
+        <div className="grid sm:grid-cols-2 gap-4 mb-8">
+          <div className="bg-gray-800 rounded-xl p-4">
+            <h2 className="text-xl font-bold mb-4 text-green-400">📅 Workshop Types</h2>
+            {types.map((t, i) => (
+              <div key={i} className="flex justify-between text-sm mb-2">
+                <span className="text-green-400">{t.type}</span>
+                <span className="text-gray-400">{t.duration}</span>
+              </div>
+            ))}
+          </div>
+          <div className="bg-gray-800 rounded-xl p-4">
+            <h2 className="text-xl font-bold mb-4 text-emerald-400">📸 Popular Topics</h2>
+            {topics.map((t, i) => (
+              <div key={i} className="flex justify-between text-sm mb-2">
+                <span className="text-emerald-400">{t.topic}</span>
+                <span className="text-gray-400">{t.level}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="bg-gradient-to-r from-green-900/50 to-emerald-900/50 rounded-xl p-6">
+          <h2 className="text-xl font-bold mb-4">💡 Workshop Tips</h2>
+          <div className="grid sm:grid-cols-2 gap-2">
+            {tips.map((t, i) => <div key={i} className="flex gap-2 text-sm"><span className="text-green-400">•</span>{t}</div>)}
+          </div>
+        </div>
+      </main>
+    </div>
+  );
+}

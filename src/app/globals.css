@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+/* Light mode overrides */
+.light-mode {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #e2e8f0;
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+}
+
+.light-mode body {
+  background: linear-gradient(to bottom right, #f8fafc, #e2e8f0) !important;
+}
+
+.light-mode .bg-gradient-to-br.from-slate-900 {
+  background: linear-gradient(to bottom right, #f8fafc, #e2e8f0) !important;
+}
+
+.light-mode .bg-slate-700 {
+  background-color: #ffffff !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.light-mode .bg-slate-800 {
+  background-color: #f1f5f9 !important;
+}
+
+.light-mode .bg-slate-900 {
+  background-color: #f8fafc !important;
+}
+
+.light-mode .text-white {
+  color: #1e293b !important;
+}
+
+.light-mode .text-gray-300,
+.light-mode .text-gray-400 {
+  color: #64748b !important;
+}
+
+.light-mode .border-slate-600,
+.light-mode .border-slate-700 {
+  border-color: #e2e8f0 !important;
+}
+
+.light-mode .bg-black.bg-opacity-50 {
+  background-color: rgba(255,255,255,0.9) !important;
+}
+
+/* Print styles */
+@media print {
+  nav, [class*="print-hidden"] {
+    display: none !important;
+  }
+
+  body {
+    padding-top: 0 !important;
+    background: white !important;
+    color: black !important;
+  }
+
+  .bg-gradient-to-br,
+  .bg-slate-700,
+  .bg-slate-800,
+  .bg-slate-900 {
+    background: white !important;
+    color: black !important;
+  }
+
+  .text-white,
+  .text-gray-300,
+  .text-gray-400 {
+    color: black !important;
+  }
+
+  .border-slate-600,
+  .border-slate-700 {
+    border-color: #ddd !important;
+  }
+
+  .bg-blue-600,
+  .bg-purple-600,
+  .bg-pink-600,
+  .bg-green-600 {
+    background: #666 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Print shoot plan nicely */
+  .shoot-plan-printable {
+    page-break-inside: avoid;
+  }
+
+  .shoot-plan-printable h2 {
+    border-bottom: 2px solid #333;
+    padding-bottom: 8px;
+  }
+
+  /* Hide interactive elements */
+  button:not(.print-button),
+  input,
+  select,
+  textarea {
+    display: none !important;
+  }
+
+  .print-button {
+    display: block !important;
+  }
+
+  /* Page breaks */
+  .page-break {
+    page-break-before: always;
+  }
+}

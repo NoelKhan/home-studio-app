@@ -1,0 +1,71 @@
+'use client';
+
+import React from 'react';
+import Navigation from '@/components/Navigation';
+
+export default function RainbowPhotoPage() {
+  const types = [
+    { type: 'Primary rainbow', char: 'Colors in normal order' },
+    { type: 'Double rainbow', char: 'Reversed colors outer' },
+    { type: 'Supernumerary', char: 'Extra bands inside' },
+    { type: 'Fogbow', char: 'White/pale, in fog' },
+    { type: 'Moonbow', char: 'Night, full moon + rain' }
+  ];
+
+  const conditions = [
+    { need: 'Sun behind you', why: 'Rainbow opposite sun' },
+    { need: 'Rain ahead', why: 'Water droplets needed' },
+    { need: 'Low sun angle', why: 'Higher rainbow arc' },
+    { need: 'Dark background', why: 'Better contrast' },
+    { need: 'Timing', why: 'After storms best' }
+  ];
+
+  const tips = [
+    'Sun behind, rain ahead',
+    'Morning/evening best',
+    'Polarizer enhances',
+    'Include foreground',
+    'Full arc is challenging',
+    'Chase after storms',
+    'Scout dark backgrounds',
+    'Act fast - they fade'
+  ];
+
+  return (
+    <div className="min-h-screen bg-gray-900 text-white">
+      <Navigation />
+      <main className="container mx-auto px-4 py-8">
+        <h1 className="text-4xl font-bold mb-2">🌈 Rainbow Photography</h1>
+        <p className="text-gray-400 mb-8">Capturing light spectrums</p>
+
+        <div className="grid sm:grid-cols-2 gap-4 mb-8">
+          <div className="bg-gray-800 rounded-xl p-4">
+            <h2 className="text-xl font-bold mb-4 text-violet-400">🌈 Rainbow Types</h2>
+            {types.map((t, i) => (
+              <div key={i} className="flex justify-between text-sm mb-2">
+                <span className="text-violet-400">{t.type}</span>
+                <span className="text-gray-500">{t.char}</span>
+              </div>
+            ))}
+          </div>
+          <div className="bg-gray-800 rounded-xl p-4">
+            <h2 className="text-xl font-bold mb-4 text-blue-400">☀️ Conditions</h2>
+            {conditions.map((c, i) => (
+              <div key={i} className="flex justify-between text-sm mb-2">
+                <span className="text-blue-400">{c.need}</span>
+                <span className="text-gray-500">{c.why}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="bg-gradient-to-r from-violet-900/50 to-blue-900/50 rounded-xl p-6">
+          <h2 className="text-xl font-bold mb-4">💡 Rainbow Tips</h2>
+          <div className="grid sm:grid-cols-2 gap-2">
+            {tips.map((t, i) => <div key={i} className="flex gap-2 text-sm"><span className="text-violet-400">•</span>{t}</div>)}
+          </div>
+        </div>
+      </main>
+    </div>
+  );
+}
