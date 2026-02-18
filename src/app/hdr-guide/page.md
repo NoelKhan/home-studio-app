@@ -142,6 +142,7 @@ Capture every detail from shadows to highlights in a single image!
 ### Method 1: Lightroom Classic (Natural HDR)
 
 **Steps**:
+
 1. Import all bracket shots
 2. Select all 3-7 images (Cmd/Ctrl + Click)
 3. Right-click → Photo Merge → HDR (Cmd/Ctrl + H)
@@ -204,6 +205,7 @@ Capture every detail from shadows to highlights in a single image!
 ### Method 1: Merge to HDR Pro
 
 **Steps**:
+
 1. File → Automate → Merge to HDR Pro
 2. Add Files → Browse for bracket shots
 3. Click OK
@@ -222,6 +224,7 @@ Capture every detail from shadows to highlights in a single image!
 ### Tone Mapping (32-bit → 8/16-bit)
 
 **Steps**:
+
 1. Image → Mode → 8 Bits/Channel (or 16 Bits)
 2. Choose **Local Adaptation** (most control)
 
@@ -258,9 +261,11 @@ Capture every detail from shadows to highlights in a single image!
 - Dedicated HDR tool
 
 **Steps**:
+
 1. Load bracket shots
 2. Choose ghosting strength
 3. Select tone mapping style:
+
    - **Details Enhancer**: Dramatic HDR
    - **Contrast Optimizer**: Natural HDR
    - **Tone Compressor**: Subtle HDR
@@ -354,11 +359,14 @@ Capture every detail from shadows to highlights in a single image!
 **Cause**: Auto white balance changed between exposures
 
 **Fix in Lightroom** (before merging):
+
 1. Select all bracket shots
 2. Match white balance:
+
    - Adjust first image
    - Copy settings (Cmd/Ctrl + C)
    - Paste to all (Cmd/Ctrl + V)
+
 3. Now merge HDR
 
 **Prevention**: Manual white balance (5500K or custom)
@@ -605,6 +613,7 @@ Capture every detail from shadows to highlights in a single image!
 - Serge Ramelli (HDR citysc
 
 apes)
+
 - Thomas Heaton (natural HDR landscapes)
 - Fstoppers (HDR tutorials)
 

@@ -1,11 +1,13 @@
 # Intentional Camera Movement (ICM)
 
 ## What is ICM?
+
 Moving the camera during a long exposure to create abstract, painterly images.
 
 ## Basic Technique
 
 ### Settings
+
 ```
 Mode: Shutter Priority or Manual
 Shutter Speed: 1/4 sec to 2 seconds
@@ -36,6 +38,7 @@ The most popular ICM technique.
 6. Review and adjust speed/distance
 
 ### Tips
+
 - Start movement before pressing shutter
 - Continue movement after shutter closes
 - Keep vertical, avoid wobble
@@ -49,6 +52,7 @@ The most popular ICM technique.
 4. Small rotation = subtle, large = dramatic
 
 ### Best subjects:
+
 - Single flower
 - Street lights at night
 - Sunsets with clouds
@@ -61,6 +65,7 @@ The most popular ICM technique.
 4. Creates "explosion" from center
 
 ### Reverse Zoom
+
 Start telephoto, zoom out during exposure.
 More subtle, dreamy effect.
 
@@ -72,6 +77,7 @@ Combine sharp base with ICM overlay:
 3. Blend in Photoshop (Screen mode, 50%)
 
 ## Post-Processing ICM
+
 - Increase contrast
 - Boost saturation
 - Crop to strongest area

@@ -1,6 +1,7 @@
 # DIY Product Photography Table
 
 ## Professional Product Table Features
+
 - Seamless curved backdrop
 - Diffused lighting from below (optional)
 - Sturdy, adjustable
@@ -9,6 +10,7 @@
 ## Build #1: PVC Sweep Table
 
 ### Materials
+
 - 1" PVC pipe: 4x 3ft, 2x 2ft, 4x 1ft
 - 4x 90° elbows
 - 4x T-connectors
@@ -16,6 +18,7 @@
 - White poster board for sweep
 
 ### Assembly
+
 ```
         [Horizontal Bar]
              /     \
@@ -34,11 +37,13 @@
 ## Build #2: Shooting Table with Light Box
 
 ### Materials
+
 - Wood frame: 1x2" lumber
 - White acrylic sheet (translucent)
 - White fabric or diffusion material
 
 ### Design
+
 ```
 Top: Diffusion fabric roof
 Back: White fabric or paper sweep
@@ -47,6 +52,7 @@ Sides: Open or fabric diffusion
 ```
 
 ### Lighting
+
 - Place strobe UNDER the acrylic for shadowless product shots
 - Add side lights through fabric panels
 - Top light through diffusion roof
@@ -56,22 +62,26 @@ Sides: Open or fabric diffusion
 ## Build #3: Infinity Curve (Budget)
 
 ### Materials
+
 - Large white poster board (22x28")
 - Box or books for support
 - Clips
 
 ### Setup
+
 1. Prop poster board against wall
 2. Let it curve naturally onto table
 3. No visible horizon line in photos
 
 ### Best For
+
 - Small products (jewelry, electronics)
 - Quick eBay/Etsy shots
 
 ## Lighting Setups for Product Tables
 
 ### Two Light Setup (Standard)
+
 ```
 [Softbox Left 45°] → [Product] ← [Softbox Right 45°]
                          ↑
@@ -79,6 +89,7 @@ Sides: Open or fabric diffusion
 ```
 
 ### Single Light + Reflector (Budget)
+
 ```
 [Softbox Left] → [Product] ← [White Card Reflector]
                       ↑
@@ -86,6 +97,7 @@ Sides: Open or fabric diffusion
 ```
 
 ### Tent/Cube Lighting (Reflective Products)
+
 ```
 [Diffusion Cube surrounds product]
 [Lights outside pointing through fabric]

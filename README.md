@@ -5,6 +5,7 @@ A comprehensive web application for planning portfolio photoshoots in home apart
 ## Features
 
 ### 🎯 Equipment Assessment
+
 - Canon EOS 550D (Rebel T2i) detailed specifications
 - Recommended lenses with use cases and price ranges
 - Essential accessories for home studio work
@@ -12,6 +13,7 @@ A comprehensive web application for planning portfolio photoshoots in home apart
 - Equipment readiness scoring and next purchase recommendations
 
 ### 💡 Lighting Setups
+
 - 12+ professional lighting configurations
 - Natural light techniques (window light, golden hour, overcast)
 - One-light setups (ring light, LED panels, bounce flash)
@@ -22,6 +24,7 @@ A comprehensive web application for planning portfolio photoshoots in home apart
 - Budget lighting options from free to professional
 
 ### 🎭 Poses & Posing Guide
+
 - 30+ flattering poses organized by genre:
   - Portraits (headshots, classic, profile, 3/4 view)
   - Couples photography
@@ -34,6 +37,7 @@ A comprehensive web application for planning portfolio photoshoots in home apart
 - Small space pose strategies
 
 ### 🎨 Backgrounds & Backdrops
+
 - 20+ backdrop options:
   - Professional seamless backgrounds
   - DIY backdrop tutorials with materials & instructions
@@ -44,6 +48,7 @@ A comprehensive web application for planning portfolio photoshoots in home apart
 - Furniture-as-props ideas
 
 ### 📐 Space Planning
+
 - Apartment-specific setups (studio, 1-bed, 2-bed)
 - Equipment recommendations per space type
 - Equipment storage solutions
@@ -51,6 +56,7 @@ A comprehensive web application for planning portfolio photoshoots in home apart
 - Creative apartment furniture usage
 
 ### 📋 Portfolio Shoot Planner
+
 - Interactive shoot planning tool
 - Select genre, apartment size, lighting, backgrounds, poses
 - Real-time plan summary
@@ -67,16 +73,19 @@ A comprehensive web application for planning portfolio photoshoots in home apart
 ## Installation & Setup
 
 1. **Navigate to the project:**
+
    ```bash
    cd home-studio-app
    ```
 
 2. **Install dependencies:**
+
    ```bash
    npm install
    ```
 
 3. **Run development server:**
+
    ```bash
    npm run dev
    ```
@@ -136,6 +145,7 @@ npm run lint
 ## Canon 550D in Home Studio
 
 The Canon 550D is ideal for apartment photography:
+
 - ✅ Lightweight & compact
 - ✅ Excellent 18MP sensor
 - ✅ Articulating screen
@@ -161,6 +171,7 @@ The Canon 550D is ideal for apartment photography:
 ---
 
 **Home Studio Photography Guide v1.0** - Optimize your apartment for photography.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

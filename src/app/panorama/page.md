@@ -127,6 +127,7 @@ Shot 4:             [--------]
 - Allows better blending
 
 **How to overlap**:
+
 1. Note landmark at right edge of frame
 2. Move camera so landmark is at left 1/3 of next frame
 3. Shoot
@@ -151,6 +152,7 @@ Shot 4:             [--------]
 ### 5. Test Shot Sequence
 
 **Before committing**:
+
 1. Shoot quick test panorama
 2. Check overlap on LCD
 3. Verify exposure consistency
@@ -164,13 +166,16 @@ Shot 4:             [--------]
 ### Method 1: Lightroom Classic (Easiest)
 
 **Steps**:
+
 1. Import all panorama shots
 2. Select all images (Cmd/Ctrl + Click)
 3. Right-click → Photo Merge → Panorama (Cmd/Ctrl + M)
 4. Choose projection:
+
    - **Spherical**: Most common, natural look
    - **Cylindrical**: Landscapes with horizontal lines
    - **Perspective**: Architecture (keeps lines straight)
+
 5. Check **Auto Crop** (removes empty edges)
 6. Click **Merge**
 
@@ -181,13 +186,16 @@ Shot 4:             [--------]
 ### Method 2: Photoshop (More Control)
 
 **Steps**:
+
 1. File → Automate → Photomerge
 2. Add Files → Browse for panorama shots
 3. Layout:
+
    - **Auto**: Let Photoshop decide
    - **Cylindrical**: For landscapes
    - **Spherical**: For wide panoramas
    - **Perspective**: For architecture
+
 4. Check **Blend Images Together**
 5. Check **Vignette Removal** (if using wide-angle lens)
 6. Click **OK**
@@ -206,6 +214,7 @@ Shot 4:             [--------]
 - Masking tools (remove people)
 
 **Steps**:
+
 1. Load images
 2. Align images (automatic)
 3. Create panorama
@@ -221,6 +230,7 @@ Shot 4:             [--------]
 **Cause**: Camera tilted during shooting
 
 **Fix in Lightroom**:
+
 1. Select panorama
 2. Crop tool (R)
 3. Enable **Guided Upright**
@@ -236,11 +246,14 @@ Shot 4:             [--------]
 **Cause**: Auto settings changed between shots
 
 **Fix in Lightroom**:
+
 1. Before stitching, select all shots
 2. Match exposure:
+
    - Adjust first image
    - Copy settings (Cmd/Ctrl + C)
    - Paste to all others (Cmd/Ctrl + V)
+
 3. Now stitch
 
 **Prevention**: Shoot manual mode, lock WB
@@ -254,6 +267,7 @@ Shot 4:             [--------]
 **Symptoms**: Objects at different distances appear doubled
 
 **Fix in Photoshop**:
+
 1. After Photomerge, use layer masks
 2. Paint out ghosted areas
 3. Blend manually
@@ -273,6 +287,7 @@ Shot 4:             [--------]
 - Software blends from shots without subject
 
 **Fix in Photoshop**:
+
 1. After merge, clone stamp tool
 2. Remove duplicate people/cars
 
@@ -285,6 +300,7 @@ Shot 4:             [--------]
 ### 1. Crop & Straighten
 
 **After stitching**, panorama has irregular edges:
+
 1. Crop tool (R in Lightroom)
 2. Drag corners to remove empty areas
 3. Keep composition strong (rule of thirds)
@@ -306,6 +322,7 @@ Shot 4:             [--------]
 ### 3. Enhance Sky
 
 **Graduated filter** (M in Lightroom):
+
 1. Drag from top down to horizon
 2. Lower exposure: -0.5 to -1.0
 3. Increase contrast: +20
@@ -351,10 +368,12 @@ Shot 4:             [--------]
 ### Finding Nodal Point
 
 **Setup**:
+
 1. Place two objects at different distances (e.g., pole 3m away, tree 10m away)
 2. Align them vertically in viewfinder
 
 **Test**:
+
 1. Pan camera left and right
 2. If objects shift relative to each other → Wrong rotation point
 3. Adjust panoramic head forward/backward
@@ -417,11 +436,13 @@ Shot 4:             [--------]
 ### Remove Tripod from Nadir
 
 **Method 1: Patch tool** (Photoshop):
+
 1. Export 360° panorama as flat image
 2. Clone stamp tool over tripod
 3. Re-import to 360° viewer
 
 **Method 2: Take extra shot**:
+
 1. After panorama sequence, remove tripod
 2. Handheld shot of ground directly below
 3. Stitch this shot into nadir position
@@ -481,6 +502,7 @@ Shot 4:             [--------]
 ### Stitching
 
 **PTGui Pro** or **Autopano Giga** (discontinued but still available):
+
 1. Load all 60-1000 images
 2. Auto-align (takes 1-4 hours on powerful PC!)
 3. Create panorama (requires 32-64 GB RAM)

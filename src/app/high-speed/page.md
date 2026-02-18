@@ -176,6 +176,7 @@ Capture water drops, bullets, explosions, and split-second moments!
 ### Timing the Shot
 
 **Manual timing**:
+
 1. Set up drip (1 drop every 2-3 seconds)
 2. Pre-focus on water surface
 3. Watch drop fall
@@ -183,6 +184,7 @@ Capture water drops, bullets, explosions, and split-second moments!
 5. Takes 50-200 attempts to get perfect timing!
 
 **Sound trigger** (easier):
+
 1. Microphone detects drop hitting water (sound wave)
 2. Trigger delays 50-100ms (adjustable)
 3. Fires camera/flash at perfect moment

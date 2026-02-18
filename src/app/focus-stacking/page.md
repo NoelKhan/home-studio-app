@@ -22,6 +22,7 @@ Perfect sharpness from front to back in macro and landscape photography!
 - ❌ Still not everything sharp
 
 **Focus stacking solution**: 
+
 1. Take multiple shots at different focus distances
 2. Blend only sharp areas from each shot
 3. Result: Everything sharp, no diffraction
@@ -137,6 +138,7 @@ Perfect sharpness from front to back in macro and landscape photography!
 ### Step 3: Shooting Sequence
 
 **Focus rail method** (macro):
+
 1. Focus on nearest point of subject
 2. Take shot
 3. Turn focus rail knob (1-2mm forward)
@@ -145,6 +147,7 @@ Perfect sharpness from front to back in macro and landscape photography!
 6. Total: 10-30 shots
 
 **Manual focus method** (no rail):
+
 1. Focus on nearest point
 2. Take shot
 3. Slightly twist focus ring (tiny amount!)
@@ -152,6 +155,7 @@ Perfect sharpness from front to back in macro and landscape photography!
 5. Repeat
 
 **Landscape method**:
+
 1. Focus on nearest foreground (1-2m away)
 2. Take shot
 3. Focus on midground (10m away)
@@ -190,6 +194,7 @@ Perfect sharpness from front to back in macro and landscape photography!
 ### Method 1: Auto-Blend Layers
 
 **Steps**:
+
 1. File → Scripts → Load Files into Stack
 2. Browse, select all focus shots (10-30 images)
 3. Check **Attempt to Automatically Align Source Images** (if handheld or slight movement)
@@ -197,6 +202,7 @@ Perfect sharpness from front to back in macro and landscape photography!
 5. Wait 1-5 minutes (loads all images as layers)
 
 **Blend**:
+
 1. Select all layers (Cmd/Ctrl + A in Layers panel)
 2. Edit → Auto-Blend Layers
 3. Choose **Stack Images**
@@ -216,14 +222,17 @@ Perfect sharpness from front to back in macro and landscape photography!
 - Want precise control
 
 **Steps**:
+
 1. Load images as layers (same as above)
 2. Select all layers
 3. Edit → Auto-Align Layers → **Auto** → OK
 4. For each layer:
+
    - Add **layer mask** (white)
    - Zoom to 100%
    - Paint black on mask where image is NOT sharp
    - Reveals sharp areas from layers below
+
 5. Flatten when done
 
 **Tool**: Soft brush, 100% opacity, black/white
@@ -251,12 +260,15 @@ Perfect sharpness from front to back in macro and landscape photography!
 ### Workflow
 
 **Steps**:
+
 1. Open Helicon Focus
 2. Drag all focus stack images into window
 3. Choose rendering method:
+
    - **Method A (Weighted Average)**: Smoothest, natural (landscapes)
    - **Method B (Depth Map)**: Sharpest (macro, insects)
    - **Method C (Pyramid)**: In-between (flowers, products)
+
 4. Click **Render**
 5. Wait 30 seconds to 2 minutes
 
@@ -267,6 +279,7 @@ Perfect sharpness from front to back in macro and landscape photography!
 ### Retouching Tools
 
 **Fix halos**:
+
 1. Retouching tab
 2. Select **Brush** tool
 3. Paint over halo
@@ -293,6 +306,7 @@ Perfect sharpness from front to back in macro and landscape photography!
 **Symptoms**: Bright glow around subject edges
 
 **Fix in Photoshop**:
+
 1. Flatten image
 2. Clone stamp tool
 3. Paint over halos from nearby area

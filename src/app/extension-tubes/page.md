@@ -26,21 +26,26 @@ Affordable macro on ANY lens with extension tubes!
 ### Magnification Calculation
 
 **Formula**:
+
 ```
 Magnification = Extension / Focal Length
 ```
 
 **Example** (50mm lens + 25mm extension tube):
+
 ```
 Magnification = 25mm / 50mm = 0.5× (1:2)
 ```
+
 - Object appears half its size on sensor
 - 4cm flower fills 2cm on sensor (half frame height)
 
 **Example** (50mm lens + 50mm extension tube):
+
 ```
 Magnification = 50mm / 50mm = 1.0× (1:1 TRUE MACRO!)
 ```
+
 - Object same size as sensor
 - 24mm × 36mm area fills full frame
 
@@ -215,6 +220,7 @@ Magnification = 50mm / 50mm = 1.0× (1:1 TRUE MACRO!)
 ### Focusing Technique
 
 **Rock back and forth**:
+
 1. Get close to subject
 2. Half-press shutter (or manual focus)
 3. Rock body forward/backward (1-2cm)
@@ -236,6 +242,7 @@ Magnification = 50mm / 50mm = 1.0× (1:1 TRUE MACRO!)
 - Eyes sharp, wings blurred (only 2mm in focus)
 
 **Solutions**:
+
 1. **Focus stacking**: 5-20 shots at different focus points, blend in Photoshop
 2. **Choose focus point carefully**: Focus on most important part (eyes, not wings)
 3. **Smaller magnification**: Use fewer tubes (more DOF)
@@ -354,6 +361,7 @@ Magnification = 50mm / 50mm = 1.0× (1:1 TRUE MACRO!)
 - Glue or tape
 
 **Steps**:
+
 1. Cut PVC to desired length (25mm, 50mm)
 2. Drill hole in body cap (remove center)
 3. Glue body cap to one end of PVC
