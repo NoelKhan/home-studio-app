@@ -23,7 +23,7 @@ export default function WildlifePhotoPage() {
             <div className="space-y-3">
               <div className="bg-slate-700 p-4 rounded">
                 <h3 className="font-bold">Telephoto Lens (400mm+)</h3>
-                <p className="text-sm text-gray-400">You can't get close. 100-400mm zoom is versatile. 600mm primes are the gold standard.</p>
+                <p className="text-sm text-gray-400">You can&apos;t get close. 100-400mm zoom is versatile. 600mm primes are the gold standard.</p>
               </div>
               <div className="bg-slate-700 p-4 rounded">
                 <h3 className="font-bold">Fast Continuous AF</h3>

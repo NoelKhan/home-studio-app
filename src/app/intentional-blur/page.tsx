@@ -25,7 +25,7 @@ export default function IntentionalBlurPage() {
             </div>
              <div className="border border-slate-600 p-4 rounded bg-slate-700/50">
                <h3 className="font-bold text-orange-300">The Zoom Burst</h3>
-               <p className="text-gray-400 text-sm">Zoom your lens in or out while the shutter is open (1/15s - 1/2s). Creates a "warp speed" tunnel effect.</p>
+               <p className="text-gray-400 text-sm">Zoom your lens in or out while the shutter is open (1/15s - 1/2s). Creates a &quot;warp speed&quot; tunnel effect.</p>
             </div>
           </div>
         </div>

@@ -52,7 +52,7 @@ export default function SportsPhotoPage() {
             <h2 className="text-2xl font-semibold mb-4 text-red-400">Indoor Sports (Low Light)</h2>
             <div className="bg-amber-900/30 border border-amber-500/50 p-4 rounded">
               <p className="text-gray-300 text-sm">
-                Gyms are notoriously dark. You'll need:
+                Gyms are notoriously dark. You&apos;ll need:
               </p>
               <ul className="list-disc list-inside text-gray-400 text-sm mt-2">
                 <li>f/2.8 lens (or faster)</li>

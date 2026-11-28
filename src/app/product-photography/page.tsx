@@ -40,7 +40,7 @@ export default function ProductPhotographyPage() {
                 <strong>Problem:</strong> Reflective surfaces show everything—including you and your camera.
               </p>
               <p className="text-gray-300 text-sm mt-2">
-                <strong>Solution:</strong> Use a "light tent" (white fabric cube) or photograph reflections of large white cards/softboxes. The product reflects the light source, not the environment.
+                <strong>Solution:</strong> Use a &quot;light tent&quot; (white fabric cube) or photograph reflections of large white cards/softboxes. The product reflects the light source, not the environment.
               </p>
             </div>
           </section>

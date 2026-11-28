@@ -26,7 +26,7 @@ export default function ModelReleasePage() {
                 <ul className="text-sm text-gray-400 mt-2 space-y-1">
                   <li>• Editorial use (news, documentary, art)</li>
                   <li>• Personal portfolio display</li>
-                  <li>• Photos in public spaces where there's no expectation of privacy</li>
+                  <li>• Photos in public spaces where there&apos;s no expectation of privacy</li>
                 </ul>
               </div>
               <div className="bg-red-900/30 border border-red-500/50 p-4 rounded">
@@ -47,7 +47,7 @@ export default function ModelReleasePage() {
               <li>Full legal name of model</li>
               <li>Description of the shoot or images</li>
               <li>Grant of rights (what you can do with the images)</li>
-              <li>Compensation (even if it's "TFP" - Time For Prints)</li>
+              <li>Compensation (even if it&apos;s &quot;TFP&quot; - Time For Prints)</li>
               <li>Signatures of both parties (and guardian if minor)</li>
               <li>Date and location</li>
             </ul>

@@ -19,12 +19,12 @@ export default function ArchitecturePhotoPage() {
           </section>
 
           <div className="p-4 border border-slate-600 rounded">
-            <h3 className="font-bold mb-2">The "Flambient" Recipe</h3>
+            <h3 className="font-bold mb-2">The &quot;Flambient&quot; Recipe</h3>
             <ol className="list-decimal list-inside text-sm text-gray-300 space-y-2">
                 <li>Shot 1: Ambient exposure (for window views)</li>
                 <li>Shot 2: Flash exposure (for color accuracy)</li>
                 <li>Shot 3: Window pull (dark exposure for highlights)</li>
-                <li>Blend in Photoshop "Lighten" mode</li>
+                <li>Blend in Photoshop &quot;Lighten&quot; mode</li>
             </ol>
           </div>
         </div>

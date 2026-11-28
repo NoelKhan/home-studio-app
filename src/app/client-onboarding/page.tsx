@@ -27,7 +27,7 @@ export default function ClientOnboardingPage() {
              <div className="pl-8 relative">
                 <div className="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-cyan-500"></div>
                 <h3 className="font-bold text-lg">2. Booking & Guide</h3>
-                <p className="text-sm text-gray-400">Contract signing and delivery of the "Style Guide" PDF.</p>
+                <p className="text-sm text-gray-400">Contract signing and delivery of the &quot;Style Guide&quot; PDF.</p>
              </div>
              <div className="pl-8 relative">
                 <div className="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-cyan-500"></div>

@@ -28,7 +28,7 @@ export default function PortraitLightingPage() {
               <h3 className="text-xl font-bold text-amber-400 mb-2">Loop</h3>
               <p className="text-sm text-gray-400 mb-2">Most versatile and flattering.</p>
               <p className="text-gray-300 text-sm">
-                <strong>Signature:</strong> A small shadow of the nose loops down toward the cheek (but doesn't touch it). Light slightly higher and to the side.
+                <strong>Signature:</strong> A small shadow of the nose loops down toward the cheek (but doesn&apos;t touch it). Light slightly higher and to the side.
               </p>
             </div>
 

@@ -51,7 +51,7 @@ export default function FileNamingPage() {
     const samples: string[] = [];
     for (let i = 0; i < 5; i++) {
       const seq = String(startSeq + i).padStart(seqDigits, '0');
-      let filename = pattern
+      const filename = pattern
         .replace(/{date}/g, date)
         .replace(/{year}/g, date.slice(0, 4))
         .replace(/{month}/g, date.slice(4, 6))

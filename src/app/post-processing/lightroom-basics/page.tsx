@@ -15,13 +15,13 @@ export default function LightroomPage() {
             <h2 className="text-xl font-semibold mb-4 text-blue-400">The 5-Step Logic</h2>
             <ol className="list-decimal list-inside space-y-4 text-gray-300">
               <li>
-                <strong className="text-white">Profile Correction:</strong> Enable "Lens Corrections" immediately to fix distortion and vignetting.
+                <strong className="text-white">Profile Correction:</strong> Enable &quot;Lens Corrections&quot; immediately to fix distortion and vignetting.
               </li>
               <li>
                 <strong className="text-white">Crop & Straighten:</strong> Fix your composition before playing with colors.
               </li>
               <li>
-                <strong className="text-white">Global Adjustments:</strong> Set Exposure, Contrast, and White Balance. Ideally, use "Auto" then tweak.
+                <strong className="text-white">Global Adjustments:</strong> Set Exposure, Contrast, and White Balance. Ideally, use &quot;Auto&quot; then tweak.
               </li>
               <li>
                 <strong className="text-white">Local Adjustments:</strong> Use Masks (Linear Gradient for skies, Radial Gradient for faces) to dodge and burn.

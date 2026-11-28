@@ -21,7 +21,7 @@ export default function ForcedPerspectivePage() {
           <div className="grid md:grid-cols-3 gap-4">
             <div className="bg-slate-700 p-4 rounded">
                <h3 className="font-bold text-yellow-300 mb-2">Theory</h3>
-               <p className="text-sm text-gray-400">Telephoto compression flattens distance, making alignment easier. Wide angle exaggerates distance for "giant" hands.</p>
+               <p className="text-sm text-gray-400">Telephoto compression flattens distance, making alignment easier. Wide angle exaggerates distance for &quot;giant&quot; hands.</p>
             </div>
              <div className="bg-slate-700 p-4 rounded">
                <h3 className="font-bold text-yellow-300 mb-2">Critical: Depth of Field</h3>

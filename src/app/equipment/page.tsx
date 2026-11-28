@@ -33,7 +33,7 @@ export default function EquipmentPage() {
               </ul>
             </div>
             <div>
-              <h3 className="text-lg font-semibold text-white mb-4">Why It's Great for Home Studio</h3>
+              <h3 className="text-lg font-semibold text-white mb-4">Why It&apos;s Great for Home Studio</h3>
               <ul className="space-y-2">
                 {CANON_550D.features.map((feature, idx) => (
                   <li key={idx} className="text-gray-300">✓ {feature}</li>

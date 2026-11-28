@@ -14,7 +14,7 @@ export default function MonitorCalibrationPage() {
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-yellow-400">Why Calibrate?</h2>
             <p className="text-gray-300">
-              If your monitor displays colors inaccurately, your edits will be wrong. You'll wonder why prints look different from your screen. Calibration ensures <strong>What You See Is What You Get (WYSIWYG)</strong>.
+              If your monitor displays colors inaccurately, your edits will be wrong. You&apos;ll wonder why prints look different from your screen. Calibration ensures <strong>What You See Is What You Get (WYSIWYG)</strong>.
             </p>
           </section>
 
@@ -32,7 +32,7 @@ export default function MonitorCalibrationPage() {
               <div className="bg-slate-700 p-4 rounded">
                 <h3 className="font-bold text-yellow-300 mb-2">How It Works</h3>
                 <p className="text-sm text-gray-400">
-                  The device hangs on your monitor. Software displays colors. The sensor reads them. A profile is created to correct your monitor's output.
+                  The device hangs on your monitor. Software displays colors. The sensor reads them. A profile is created to correct your monitor&apos;s output.
                 </p>
               </div>
             </div>

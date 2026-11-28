@@ -111,7 +111,7 @@ export default function AspectRatiosPage() {
 
   const calculateCustomCrop = () => {
     const currentDecimal = imageWidth / imageHeight;
-    let matchingRatio = aspectRatios.find(r => Math.abs(r.decimal - currentDecimal) < 0.01);
+    const matchingRatio = aspectRatios.find(r => Math.abs(r.decimal - currentDecimal) < 0.01);
     return matchingRatio?.ratio || `${(currentDecimal).toFixed(2)}:1`;
   };
 
@@ -271,11 +271,11 @@ export default function AspectRatiosPage() {
                 <div className="space-y-2 text-sm">
                   <div className="flex justify-between">
                     <span className="text-gray-400">Maximum print (300dpi):</span>
-                    <span>{(currentRatio.crop550d.width / 300).toFixed(1)}" × {(currentRatio.crop550d.height / 300).toFixed(1)}"</span>
+                    <span>{(currentRatio.crop550d.width / 300).toFixed(1)}&quot; × {(currentRatio.crop550d.height / 300).toFixed(1)}&quot;</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-gray-400">Web (72dpi):</span>
-                    <span>{(currentRatio.crop550d.width / 72).toFixed(0)}" × {(currentRatio.crop550d.height / 72).toFixed(0)}"</span>
+                    <span>{(currentRatio.crop550d.width / 72).toFixed(0)}&quot; × {(currentRatio.crop550d.height / 72).toFixed(0)}&quot;</span>
                   </div>
                 </div>
               </div>

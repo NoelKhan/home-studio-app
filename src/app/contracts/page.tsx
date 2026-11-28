@@ -199,7 +199,7 @@ ${formData.clientEmail || '[Email]'}
 `;
 
     currentClauses.forEach((clause, idx) => {
-      let content = clause.content
+      const content = clause.content
         .replace('{sessionDate}', formData.sessionDate || '[DATE]')
         .replace('{sessionTime}', formData.sessionTime || '[TIME]')
         .replace('{sessionLocation}', formData.sessionLocation || '[LOCATION]')

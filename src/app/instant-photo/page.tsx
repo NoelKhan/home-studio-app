@@ -21,7 +21,7 @@ export default function InstantPhotoPage() {
           <div className="bg-white text-black p-4 rotate-1 rounded shadow-lg w-64 mx-auto">
              <div className="bg-black aspect-square mb-4"></div>
              <p className="font-handwriting text-center">Shake it like a...</p>
-             <p className="text-xs text-center text-gray-500">(Actually don't shake it, it ruins the chemistry)</p>
+             <p className="text-xs text-center text-gray-500">(Actually don&apos;t shake it, it ruins the chemistry)</p>
           </div>
         </div>
       </div>

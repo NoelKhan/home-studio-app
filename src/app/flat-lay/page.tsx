@@ -14,7 +14,7 @@ export default function FlatLayPage() {
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-pink-400">The Instagram Aesthetic</h2>
             <p className="text-gray-300">
-              Flat lay is shooting objects from directly above. Popular for food, fashion accessories, tech gadgets, and "outfit of the day" posts.
+              Flat lay is shooting objects from directly above. Popular for food, fashion accessories, tech gadgets, and &quot;outfit of the day&quot; posts.
             </p>
           </section>
 
@@ -27,7 +27,7 @@ export default function FlatLayPage() {
               </div>
               <div className="bg-slate-700 p-4 rounded">
                 <h3 className="font-bold text-pink-300 mb-2">Negative Space</h3>
-                <p className="text-sm text-gray-400">Don't fill every inch. Leave room to breathe. Good for adding text overlays.</p>
+                <p className="text-sm text-gray-400">Don&apos;t fill every inch. Leave room to breathe. Good for adding text overlays.</p>
               </div>
               <div className="bg-slate-700 p-4 rounded">
                 <h3 className="font-bold text-pink-300 mb-2">Color Story</h3>

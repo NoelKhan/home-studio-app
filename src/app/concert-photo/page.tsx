@@ -14,7 +14,7 @@ export default function ConcertPhotoPage() {
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-purple-500">Pit Etiquette & Settings</h2>
             <p className="text-gray-300">
-              Surviving the "First 3 Songs, No Flash" rule. High ISO performance, fast primes, and anticipating the beat drop.
+              Surviving the &quot;First 3 Songs, No Flash&quot; rule. High ISO performance, fast primes, and anticipating the beat drop.
             </p>
           </section>
 

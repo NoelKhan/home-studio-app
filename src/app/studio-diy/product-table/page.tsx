@@ -12,7 +12,7 @@ export default function ProductTablePage() {
         <h1 className="text-4xl font-bold mb-6">DIY Product Table</h1>
         <div className="bg-slate-800 rounded-lg p-6 border border-slate-700 space-y-6">
           <section>
-            <h2 className="text-xl font-semibold mb-4 text-purple-400">The "Infinite" White Background</h2>
+            <h2 className="text-xl font-semibold mb-4 text-purple-400">The &quot;Infinite&quot; White Background</h2>
             <p className="text-gray-300 mb-4">
               For e-commerce, you want a seamless curve (sweep) so there is no horizon line behind the product.
             </p>

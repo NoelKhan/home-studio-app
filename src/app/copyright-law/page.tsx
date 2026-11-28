@@ -29,7 +29,7 @@ export default function CopyrightLawPage() {
             <h2 className="text-2xl font-semibold mb-4 text-cyan-400">Work for Hire</h2>
             <div className="bg-slate-700 p-4 rounded">
               <p className="text-gray-300 text-sm">
-                If you're an <strong>employee</strong> taking photos as part of your job, the employer owns the copyright. If you're an <strong>independent contractor</strong>, you own it unless there's a written "work for hire" agreement transferring rights.
+                If you&apos;re an <strong>employee</strong> taking photos as part of your job, the employer owns the copyright. If you&apos;re an <strong>independent contractor</strong>, you own it unless there&apos;s a written &quot;work for hire&quot; agreement transferring rights.
               </p>
             </div>
           </section>
@@ -47,7 +47,7 @@ export default function CopyrightLawPage() {
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-cyan-400">Register Your Work</h2>
             <p className="text-gray-300">
-              In the US, register with the <strong>US Copyright Office</strong> within 3 months of publication (or before infringement). This allows you to sue for statutory damages ($750-$150,000 per work) and attorney's fees.
+              In the US, register with the <strong>US Copyright Office</strong> within 3 months of publication (or before infringement). This allows you to sue for statutory damages ($750-$150,000 per work) and attorney&apos;s fees.
             </p>
           </section>
         </div>

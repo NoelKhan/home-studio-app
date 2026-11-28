@@ -14,7 +14,7 @@ export default function PetPhotoPage() {
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-orange-400">Get on Their Level</h2>
             <p className="text-gray-300">
-              The #1 rule: <strong>Shoot from the pet's eye level.</strong> Get down on the floor. This creates an intimate perspective that connects the viewer to the animal.
+              The #1 rule: <strong>Shoot from the pet&apos;s eye level.</strong> Get down on the floor. This creates an intimate perspective that connects the viewer to the animal.
             </p>
           </section>
 

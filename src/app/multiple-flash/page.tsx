@@ -23,7 +23,7 @@ export default function MultipleFlashPage() {
              <ul className="space-y-3">
                 <li className="flex items-center">
                    <span className="bg-blue-600 w-24 py-1 text-center rounded text-sm font-bold mr-4">Mode</span>
-                   <span>"Multi" or "RPT" (Repeating) mode on your speedlight.</span>
+                   <span>&quot;Multi&quot; or &quot;RPT&quot; (Repeating) mode on your speedlight.</span>
                 </li>
                  <li className="flex items-center">
                    <span className="bg-blue-600 w-24 py-1 text-center rounded text-sm font-bold mr-4">Hz (Frequency)</span>

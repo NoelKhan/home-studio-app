@@ -28,7 +28,7 @@ export default function DoubleExposurePage() {
             <div className="bg-slate-700 p-4 rounded">
               <h3 className="font-bold text-purple-300 mb-2">Technique 2: Ghosting</h3>
               <p className="text-sm text-gray-400">
-                Shoot a portrait, move slightly, and shoot again with underexposure to create a motion blur or "spirit" effect.
+                Shoot a portrait, move slightly, and shoot again with underexposure to create a motion blur or &quot;spirit&quot; effect.
               </p>
             </div>
           </div>

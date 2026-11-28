@@ -36,7 +36,7 @@ export default function WoodlandPhotographyPage() {
       <Navigation />
       <main className="container mx-auto px-4 py-8">
         <h1 className="text-4xl font-bold mb-2">🌿 Woodland Photography</h1>
-        <p className="text-gray-400 mb-8">Nature's quiet spaces</p>
+        <p className="text-gray-400 mb-8">Nature&apos;s quiet spaces</p>
 
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           <div className="bg-gray-800 rounded-xl p-4">

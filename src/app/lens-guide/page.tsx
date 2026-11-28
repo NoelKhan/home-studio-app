@@ -41,7 +41,7 @@ export default function LensGuidePage() {
           <section className="bg-green-900/30 border border-green-500/50 p-4 rounded">
             <h3 className="font-bold text-green-300 mb-2">Budget Starter Kit</h3>
             <p className="text-gray-300 text-sm">
-              Skip the kit lens. Buy a <strong>50mm f/1.8</strong> ($100-200). It's sharp, has great low-light performance, and forces you to learn composition by moving your feet.
+              Skip the kit lens. Buy a <strong>50mm f/1.8</strong> ($100-200). It&apos;s sharp, has great low-light performance, and forces you to learn composition by moving your feet.
             </p>
           </section>
         </div>

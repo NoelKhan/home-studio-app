@@ -14,7 +14,7 @@ export default function PrintSizesPage() {
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-emerald-400">The 300 DPI Standard</h2>
             <p className="text-gray-300">
-              For high-quality prints, you need <strong>300 pixels per inch (DPI/PPI)</strong>. This means for an 8x10" print, you need at least 2400 x 3000 pixels (7.2 megapixels).
+              For high-quality prints, you need <strong>300 pixels per inch (DPI/PPI)</strong>. This means for an 8x10&quot; print, you need at least 2400 x 3000 pixels (7.2 megapixels).
             </p>
           </section>
 
@@ -30,12 +30,12 @@ export default function PrintSizesPage() {
                   </tr>
                 </thead>
                 <tbody className="text-gray-300">
-                  <tr className="border-b border-slate-700"><td className="py-2 px-3">4x6"</td><td className="py-2 px-3">1200 x 1800</td><td className="py-2 px-3">2.2 MP</td></tr>
-                  <tr className="border-b border-slate-700"><td className="py-2 px-3">5x7"</td><td className="py-2 px-3">1500 x 2100</td><td className="py-2 px-3">3.2 MP</td></tr>
-                  <tr className="border-b border-slate-700"><td className="py-2 px-3">8x10"</td><td className="py-2 px-3">2400 x 3000</td><td className="py-2 px-3">7.2 MP</td></tr>
-                  <tr className="border-b border-slate-700"><td className="py-2 px-3">11x14"</td><td className="py-2 px-3">3300 x 4200</td><td className="py-2 px-3">13.9 MP</td></tr>
-                  <tr className="border-b border-slate-700"><td className="py-2 px-3">16x20"</td><td className="py-2 px-3">4800 x 6000</td><td className="py-2 px-3">28.8 MP</td></tr>
-                  <tr><td className="py-2 px-3">24x36"</td><td className="py-2 px-3">7200 x 10800</td><td className="py-2 px-3">77.8 MP</td></tr>
+                  <tr className="border-b border-slate-700"><td className="py-2 px-3">4x6&quot;</td><td className="py-2 px-3">1200 x 1800</td><td className="py-2 px-3">2.2 MP</td></tr>
+                  <tr className="border-b border-slate-700"><td className="py-2 px-3">5x7&quot;</td><td className="py-2 px-3">1500 x 2100</td><td className="py-2 px-3">3.2 MP</td></tr>
+                  <tr className="border-b border-slate-700"><td className="py-2 px-3">8x10&quot;</td><td className="py-2 px-3">2400 x 3000</td><td className="py-2 px-3">7.2 MP</td></tr>
+                  <tr className="border-b border-slate-700"><td className="py-2 px-3">11x14&quot;</td><td className="py-2 px-3">3300 x 4200</td><td className="py-2 px-3">13.9 MP</td></tr>
+                  <tr className="border-b border-slate-700"><td className="py-2 px-3">16x20&quot;</td><td className="py-2 px-3">4800 x 6000</td><td className="py-2 px-3">28.8 MP</td></tr>
+                  <tr><td className="py-2 px-3">24x36&quot;</td><td className="py-2 px-3">7200 x 10800</td><td className="py-2 px-3">77.8 MP</td></tr>
                 </tbody>
               </table>
             </div>

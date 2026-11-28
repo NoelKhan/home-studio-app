@@ -14,7 +14,7 @@ export default function TestimonialsPage() {
            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Testimonial Card 1 */}
               <div className="bg-slate-700 p-6 rounded relative">
-                <span className="text-4xl text-blue-400 absolute top-2 left-2">"</span>
+                <span className="text-4xl text-blue-400 absolute top-2 left-2">&quot;</span>
                 <p className="text-gray-300 italic mb-4 pt-4">
                     I was worried about the small space, but the photos look like they were taken in a massive professional studio. Absolute magic!
                 </p>
@@ -29,7 +29,7 @@ export default function TestimonialsPage() {
 
               {/* Testimonial Card 2 */}
               <div className="bg-slate-700 p-6 rounded relative">
-                <span className="text-4xl text-blue-400 absolute top-2 left-2">"</span>
+                <span className="text-4xl text-blue-400 absolute top-2 left-2">&quot;</span>
                 <p className="text-gray-300 italic mb-4 pt-4">
                     The printed album is stunning. The layout design perfectly captured the emotion of our day. Highly recommended.
                 </p>

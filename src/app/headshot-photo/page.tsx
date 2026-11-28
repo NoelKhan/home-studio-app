@@ -14,12 +14,12 @@ export default function HeadshotPhotoPage() {
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-orange-400">The Modern Portrait</h2>
             <p className="text-gray-300">
-              Clamshell lighting, expression coaching ("squinch"), and tethering for instant client feedback.
+              Clamshell lighting, expression coaching (&quot;squinch&quot;), and tethering for instant client feedback.
             </p>
           </section>
 
           <div className="bg-slate-700 p-4 rounded text-center">
-            <h3 className="font-bold mb-2">The "Peter Hurley" Setup</h3>
+            <h3 className="font-bold mb-2">The &quot;Peter Hurley&quot; Setup</h3>
             <div className="flex justify-center items-center space-x-4">
                 <div className="w-16 h-16 border-2 border-white rounded-full flex items-center justify-center">Subject</div>
                 <div className="text-2xl">←</div>

@@ -77,7 +77,7 @@ export default function MirrorLockPage() {
             <li>1. Menu → Custom Functions (C.Fn)</li>
             <li>2. Navigate to C.Fn III: Autofocus/Drive</li>
             <li>3. Select option 7: Mirror lockup</li>
-            <li>4. Set to "1: Enable"</li>
+            <li>4. Set to &quot;1: Enable&quot;</li>
             <li>5. Press SET to confirm</li>
           </ol>
           <p className="text-sm text-gray-400 mt-4">Pro Tip: Combine with 2-second timer for best results without remote</p>

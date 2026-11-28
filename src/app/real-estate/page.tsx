@@ -24,7 +24,7 @@ export default function RealEstatePhotoPage() {
               <li><strong>Ultra-Wide Lens:</strong> 10-18mm on crop, 16-35mm on full frame. Shows more room in tight spaces.</li>
               <li><strong>Tripod:</strong> Low-light interiors require stability for HDR bracketing.</li>
               <li><strong>Remote Trigger:</strong> Avoid camera shake during long exposures.</li>
-              <li><strong>Flash (Optional):</strong> For "flambient" technique—blending flash with ambient light.</li>
+              <li><strong>Flash (Optional):</strong> For &quot;flambient&quot; technique—blending flash with ambient light.</li>
             </ul>
           </section>
 

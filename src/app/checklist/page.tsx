@@ -177,7 +177,7 @@ export default function ChecklistPage() {
         {progress === 100 && (
           <div className="mt-8 bg-green-900 bg-opacity-30 border border-green-600 rounded-lg p-8 text-center">
             <div className="text-6xl mb-4">🎉</div>
-            <h2 className="text-2xl font-bold text-green-400 mb-2">You're Ready to Shoot!</h2>
+            <h2 className="text-2xl font-bold text-green-400 mb-2">You&apos;re Ready to Shoot!</h2>
             <p className="text-green-300">All checklist items complete. Time to create some amazing photos!</p>
           </div>
         )}

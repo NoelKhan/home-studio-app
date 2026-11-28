@@ -15,17 +15,17 @@ export default function NewbornPhotoPage() {
             <h2 className="text-xl font-bold text-red-300 mb-2">⚠️ Safety First</h2>
             <ul className="text-gray-300 text-sm space-y-1">
               <li>• NEVER leave a baby unattended on a prop, even for a second.</li>
-              <li>• Always have a spotter (parent) within arm's reach.</li>
+              <li>• Always have a spotter (parent) within arm&apos;s reach.</li>
               <li>• Support the head at all times.</li>
               <li>• Keep the room warm (80-85°F / 27-29°C).</li>
-              <li>• Some "posed" shots are composites—never force a position.</li>
+              <li>• Some &quot;posed&quot; shots are composites—never force a position.</li>
             </ul>
           </section>
 
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-pink-400">The Ideal Window: Days 5-14</h2>
             <p className="text-gray-300">
-              Newborns are sleepiest and most flexible in the first two weeks. They curl naturally into fetal positions. After 14 days, they're more alert and less pliable.
+              Newborns are sleepiest and most flexible in the first two weeks. They curl naturally into fetal positions. After 14 days, they&apos;re more alert and less pliable.
             </p>
           </section>
 
@@ -34,7 +34,7 @@ export default function NewbornPhotoPage() {
             <div className="grid md:grid-cols-2 gap-4">
               <div className="bg-slate-700 p-4 rounded">
                 <h3 className="font-bold mb-2">Lighting</h3>
-                <p className="text-sm text-gray-400">Natural window light (soft, diffused) is preferred. Use a reflector to fill shadows. No flash near baby's eyes.</p>
+                <p className="text-sm text-gray-400">Natural window light (soft, diffused) is preferred. Use a reflector to fill shadows. No flash near baby&apos;s eyes.</p>
               </div>
               <div className="bg-slate-700 p-4 rounded">
                 <h3 className="font-bold mb-2">Props</h3>
@@ -42,11 +42,11 @@ export default function NewbornPhotoPage() {
               </div>
               <div className="bg-slate-700 p-4 rounded">
                 <h3 className="font-bold mb-2">White Noise</h3>
-                <p className="text-sm text-gray-400">A loud "shushing" machine keeps babies asleep through the session.</p>
+                <p className="text-sm text-gray-400">A loud &quot;shushing&quot; machine keeps babies asleep through the session.</p>
               </div>
               <div className="bg-slate-700 p-4 rounded">
                 <h3 className="font-bold mb-2">Patience</h3>
-                <p className="text-sm text-gray-400">Sessions last 2-4 hours. Babies need feeding, changing, soothing. Don't rush.</p>
+                <p className="text-sm text-gray-400">Sessions last 2-4 hours. Babies need feeding, changing, soothing. Don&apos;t rush.</p>
               </div>
             </div>
           </section>

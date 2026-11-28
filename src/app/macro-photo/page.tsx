@@ -12,7 +12,7 @@ export default function MacroPhotoPage() {
         <h1 className="text-4xl font-bold mb-6">Macro Photography</h1>
         <div className="bg-slate-800 rounded-lg p-6 border border-slate-700 space-y-6">
           <section>
-            <h2 className="text-2xl font-semibold mb-4 text-lime-400">What is "True" Macro?</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-lime-400">What is &quot;True&quot; Macro?</h2>
             <p className="text-gray-300">
               1:1 magnification ratio means the subject is projected onto the sensor at life-size. A 1cm bug appears 1cm on a full-frame sensor.
             </p>
@@ -54,7 +54,7 @@ export default function MacroPhotoPage() {
               <ul className="list-disc list-inside text-gray-400 text-sm mt-2">
                 <li><strong>Focus Stacking:</strong> Take many shots at different focus points, merge in software.</li>
                 <li><strong>Smaller Aperture:</strong> f/16-f/22 (but diffraction softens the image).</li>
-                <li><strong>Parallel to Subject:</strong> Keep the camera sensor parallel to the subject's plane.</li>
+                <li><strong>Parallel to Subject:</strong> Keep the camera sensor parallel to the subject&apos;s plane.</li>
               </ul>
             </div>
           </section>

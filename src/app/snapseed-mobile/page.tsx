@@ -34,7 +34,7 @@ export default function SnapseedMobilePage() {
       <Navigation />
       <main className="container mx-auto px-4 py-8">
         <h1 className="text-4xl font-bold mb-2">📱 Snapseed Mobile</h1>
-        <p className="text-gray-400 mb-8">Google's free editor</p>
+        <p className="text-gray-400 mb-8">Google&apos;s free editor</p>
 
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           <div className="bg-gray-800 rounded-xl p-4">

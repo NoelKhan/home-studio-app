@@ -14,7 +14,7 @@ export default function ScanographyPage() {
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-cyan-500">The Flatbed Studio</h2>
             <p className="text-gray-300">
-              Your scanner isn't just for documents. It's a high-megapixel macro camera with a very shallow depth of field and unique lighting characteristic.
+              Your scanner isn&apos;t just for documents. It&apos;s a high-megapixel macro camera with a very shallow depth of field and unique lighting characteristic.
             </p>
           </section>
 
@@ -29,7 +29,7 @@ export default function ScanographyPage() {
                 <h3 className="font-bold text-lg mb-2">Advantages</h3>
                 <ul className="list-disc list-inside text-gray-300 text-sm">
                    <li>Extreme detail (often 600dpi+)</li>
-                   <li>Unique "falling off" focus</li>
+                   <li>Unique &quot;falling off&quot; focus</li>
                    <li>Bottom-up lighting</li>
                    <li>Total control in a small space</li>
                 </ul>

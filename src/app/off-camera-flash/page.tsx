@@ -40,7 +40,7 @@ export default function OffCameraFlashPage() {
             <h2 className="text-2xl font-semibold mb-4 text-purple-400">Basic Setup: One Light Portrait</h2>
             <div className="bg-slate-700 p-5 rounded">
               <ol className="list-decimal list-inside space-y-3 text-gray-300">
-                <li>Place flash on a light stand at <strong>45° to the side</strong> and <strong>45° above</strong> the subject's eye level.</li>
+                <li>Place flash on a light stand at <strong>45° to the side</strong> and <strong>45° above</strong> the subject&apos;s eye level.</li>
                 <li>Attach a <strong>softbox or umbrella</strong> to diffuse the light.</li>
                 <li>Set camera to Manual: ISO 100, f/5.6, 1/200s (sync speed).</li>
                 <li>Set flash to Manual: Start at 1/8 power.</li>

@@ -63,9 +63,9 @@ export default function SensorCleaningPage() {
           <ol className="space-y-2">
             <li>1. Fully charge battery (required)</li>
             <li>2. Menu → Setup Tab (wrench icon)</li>
-            <li>3. Select "Sensor cleaning"</li>
-            <li>4. Select "Clean manually"</li>
-            <li>5. Select "OK" - mirror will lock up</li>
+            <li>3. Select &quot;Sensor cleaning&quot;</li>
+            <li>4. Select &quot;Clean manually&quot;</li>
+            <li>5. Select &quot;OK&quot; - mirror will lock up</li>
             <li>6. Use rocket blower - never touch sensor!</li>
             <li>7. Turn off camera when done</li>
           </ol>

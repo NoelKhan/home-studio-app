@@ -24,7 +24,7 @@ export default function CompositingPage() {
                 </div>
                  <div className="bg-slate-700 p-4 rounded">
                     <h3 className="font-bold text-white mb-1">3. Color Harmony</h3>
-                    <p className="text-gray-400 text-sm">Use a "Color Lookup" adjustment layer on top of everything to unify all layers with a single grade.</p>
+                    <p className="text-gray-400 text-sm">Use a &quot;Color Lookup&quot; adjustment layer on top of everything to unify all layers with a single grade.</p>
                 </div>
              </div>
           </section>

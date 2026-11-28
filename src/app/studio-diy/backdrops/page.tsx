@@ -14,7 +14,7 @@ export default function BackdropsPage() {
           <section>
             <h2 className="text-xl font-semibold mb-4 text-white">Hand-Painted Canvas</h2>
             <p className="text-gray-300">
-              The "Oliphant" look costs thousands. You can do it for $60.
+              The &quot;Oliphant&quot; look costs thousands. You can do it for $60.
             </p>
             <ul className="list-disc list-inside mt-4 text-gray-300 space-y-2">
                <li><strong>Material:</strong> Heavy canvas drop cloth (Home Depot). 9x12 ft.</li>

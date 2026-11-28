@@ -53,7 +53,7 @@ export default function SEOPhotographersPage() {
             {keywords.map((k, i) => (
               <div key={i} className="mb-2 text-sm">
                 <div className="text-emerald-400">{k.type}</div>
-                <div className="text-gray-500">"{k.example}"</div>
+                <div className="text-gray-500">&quot;{k.example}&quot;</div>
               </div>
             ))}
           </div>

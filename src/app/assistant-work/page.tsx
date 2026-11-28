@@ -47,7 +47,7 @@ export default function AssistantWorkPage() {
             ))}
           </div>
           <div className="bg-gray-800 rounded-xl p-4">
-            <h2 className="text-xl font-bold mb-4 text-rose-400">📚 What You\'ll Learn</h2>
+            <h2 className="text-xl font-bold mb-4 text-rose-400">📚 What You\&apos;ll Learn</h2>
             {learn.map((l, i) => (
               <div key={i} className="flex justify-between text-sm mb-2">
                 <span className="text-rose-400">{l.skill}</span>

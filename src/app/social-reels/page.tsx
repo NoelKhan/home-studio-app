@@ -25,7 +25,7 @@ export default function SocialReelsPage() {
                 <span className="bg-slate-700 px-3 py-1 rounded-full text-sm">Posing Tips</span>
                 <span className="bg-slate-700 px-3 py-1 rounded-full text-sm">Outfit Inspo</span>
                 <span className="bg-slate-700 px-3 py-1 rounded-full text-sm">Location Scouting</span>
-                <span className="bg-slate-700 px-3 py-1 rounded-full text-sm">"What I See vs Camera"</span>
+                <span className="bg-slate-700 px-3 py-1 rounded-full text-sm">&quot;What I See vs Camera&quot;</span>
              </div>
           </div>
         </div>

@@ -25,7 +25,7 @@ export default function InfraredPage() {
              </div>
              <div className="bg-slate-700 p-4 rounded">
                 <h3 className="font-bold text-rose-300">Option 2: Camera Conversion</h3>
-                <p className="text-sm text-gray-400">Expensive ($300+), involves removing the sensor's IR-cut filter. Allows handheld shooting.</p>
+                <p className="text-sm text-gray-400">Expensive ($300+), involves removing the sensor&apos;s IR-cut filter. Allows handheld shooting.</p>
              </div>
           </div>
         </div>

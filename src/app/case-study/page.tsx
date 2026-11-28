@@ -22,7 +22,7 @@ export default function CaseStudyPage() {
                     <span className="text-gray-400">Cover Image: Corporate Branding</span>
                 </div>
                 <div className="p-6">
-                    <h2 className="text-2xl font-bold mb-2">The "Tech CEO" Branding Session</h2>
+                    <h2 className="text-2xl font-bold mb-2">The &quot;Tech CEO&quot; Branding Session</h2>
                     <p className="text-gray-300 mb-4">
                         <strong>Challenge:</strong> Client needed high-end, authoritative portraits but only had 30 minutes.
                         <br />

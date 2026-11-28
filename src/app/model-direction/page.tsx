@@ -53,7 +53,7 @@ export default function ModelDirectionPage() {
             <h2 className="text-xl font-bold mb-4">💬 Verbal Cues</h2>
             {cues.map((c, i) => (
               <div key={i} className="flex justify-between text-sm mb-2">
-                <span className="text-orange-400">"{c.cue}"</span>
+                <span className="text-orange-400">&quot;{c.cue}&quot;</span>
                 <span className="text-gray-400">{c.effect}</span>
               </div>
             ))}

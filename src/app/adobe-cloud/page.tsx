@@ -40,7 +40,7 @@ export default function AdobeCloudPage() {
 
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           <div className="bg-gray-800 rounded-xl p-4">
-            <h2 className="text-xl font-bold mb-4 text-red-400">📦 What's Included</h2>
+            <h2 className="text-xl font-bold mb-4 text-red-400">📦 What&apos;s Included</h2>
             {included.map((i, idx) => (
               <div key={idx} className="flex justify-between text-sm mb-2">
                 <span className="text-red-400">{i.app}</span>

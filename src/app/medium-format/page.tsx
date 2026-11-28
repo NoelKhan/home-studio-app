@@ -14,7 +14,7 @@ export default function MediumFormatPage() {
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-teal-600">The 120 Look</h2>
             <p className="text-gray-300">
-              Why larger sensors/negatives matter. Shallow depth of field at wider angles, insane resolution, and the famous "3D Pop" effect.
+              Why larger sensors/negatives matter. Shallow depth of field at wider angles, insane resolution, and the famous &quot;3D Pop&quot; effect.
             </p>
           </section>
 

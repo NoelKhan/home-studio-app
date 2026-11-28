@@ -19,7 +19,7 @@ export default function CyanotypePage() {
           </section>
 
           <div className="bg-slate-700 text-slate-200 p-6 rounded-lg text-center font-serif italic border border-blue-900 shadow-[0_0_15px_rgba(37,99,235,0.3)]">
-             "Shadows of objects placed upon the paper leave their white imprint on a deep blue sky."
+             &quot;Shadows of objects placed upon the paper leave their white imprint on a deep blue sky.&quot;
           </div>
           
           <div className="grid grid-cols-2 gap-4">

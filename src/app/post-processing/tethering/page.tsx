@@ -14,7 +14,7 @@ export default function TetheringPage() {
           <section>
             <h2 className="text-xl font-semibold mb-4 text-orange-500">Why Tether?</h2>
             <p className="text-gray-300 mb-4">
-              Looking at a 3-inch LCD screen leads to mistakes. Tethering shoots photos directly to your laptop's 15-inch screen so you can check focus, lighting, and styling in real-time.
+              Looking at a 3-inch LCD screen leads to mistakes. Tethering shoots photos directly to your laptop&apos;s 15-inch screen so you can check focus, lighting, and styling in real-time.
             </p>
           </section>
 

@@ -47,7 +47,7 @@ export default function SkinRetouchingPage() {
             ))}
           </div>
           <div className="bg-gray-800 rounded-xl p-4">
-            <h2 className="text-xl font-bold mb-4 text-red-400">❌ Don'ts</h2>
+            <h2 className="text-xl font-bold mb-4 text-red-400">❌ Don&apos;ts</h2>
             {donts.map((d, i) => (
               <div key={i} className="flex justify-between text-sm mb-2">
                 <span className="text-red-400">{d.avoid}</span>
