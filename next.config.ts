@@ -2,9 +2,8 @@ import path from 'node:path';
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  // This project lives inside the Self-made monorepo, whose root also has a
-  // lockfile. Pin the root here so Next doesn't treat the whole repo as its
-  // workspace.
+  // Pin the workspace root to this folder, so Next doesn't pick up a lockfile in a
+  // parent directory when the project is checked out inside a larger repository.
   turbopack: { root: path.resolve(__dirname) },
 };
 

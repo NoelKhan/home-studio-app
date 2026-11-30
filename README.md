@@ -70,9 +70,13 @@ The app used to be about a thousand hand-written page components, many of them n
 (`hdr-guide`, `hdr-photo`, `hdr-photography`, `hdr-techniques`). They were migrated once into
 `src/content/library.json`: each page's headings, text and data tables became structured
 sections, duplicates were merged, and placeholder mini-apps (sample clients, invoices, timers)
-were dropped, since the planner replaces them. Long-form Markdown notes, including the technique
-notes that used to live in `Photography/`, are attached to their topics. One template,
+were dropped, since the planner replaces them. Long-form Markdown notes, including a set of
+photography technique notes, are attached to their topics. One template,
 `app/learn/[slug]/page.tsx`, renders every topic.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
 
 ## Limits
 
