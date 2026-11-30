@@ -66,7 +66,7 @@ export default function SunTimeline({
   return (
     <div>
       <div
-        className="relative h-8 overflow-hidden rounded-lg bg-zinc-950 ring-1 ring-zinc-800"
+        className="print-colors relative h-8 overflow-hidden rounded-lg bg-zinc-950 ring-1 ring-zinc-800"
         role="img"
         aria-label="Light through the day"
       >

@@ -268,7 +268,7 @@ export default function Planner() {
 
   if (!plan) {
     return (
-      <div className={plans.length ? 'grid gap-6 lg:grid-cols-[16rem_1fr]' : ''}>
+      <div className={plans.length ? 'grid gap-6 lg:grid-cols-[16rem_1fr] print:block' : ''}>
         {plans.length > 0 && sidebar}
         <div>
           <h2 className="mb-4 text-lg font-semibold text-zinc-100">Start a plan from a shot list</h2>
@@ -293,7 +293,7 @@ export default function Planner() {
   const gear = progress(plan.gear);
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[16rem_1fr]">
+    <div className="grid gap-6 lg:grid-cols-[16rem_1fr] print:block">
       {sidebar}
       <div className="min-w-0 space-y-6">
         <div className="flex flex-wrap items-start justify-between gap-4">

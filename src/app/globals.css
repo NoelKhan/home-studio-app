@@ -73,4 +73,20 @@ body {
   body {
     @apply bg-white text-zinc-900;
   }
+  /* The screen palette is light text on dark panels; on paper everything is dark on white. */
+  body *:not(.print-colors, .print-colors *) {
+    color: var(--color-zinc-900) !important;
+    background-color: transparent !important;
+    border-color: var(--color-zinc-300) !important;
+    box-shadow: none !important;
+  }
+  /* Keep colour where it carries meaning, such as the golden-hour timeline. */
+  .print-colors,
+  .print-colors * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  body svg * {
+    color: inherit !important;
+  }
 }
