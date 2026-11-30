@@ -1,188 +1,83 @@
-# 📸 Home Studio Photography Guide & Planner
+# Home Studio
 
-A comprehensive web application for planning portfolio photoshoots in home apartment settings with a Canon 550D camera. This guide covers equipment assessment, lighting setups, posing techniques, backgrounds, and space optimization for photography enthusiasts with limited space.
+A photography workbench for small spaces. Plan a shoot, sketch the lighting to scale, work out the
+exposure, and look things up, all in the browser with nothing to sign up for.
 
-## Features
+- **Shoot planner.** Start from a shot list (headshots, product, food, self-portrait, portfolio)
+  and get golden-hour and sunrise times for the place and date, a linked lighting diagram, camera,
+  light and backdrop choices, a shot list you can add poses to, a pre-shoot checklist, and notes.
+  It flags when your start time falls in golden or blue hour, prints cleanly, and backs up to a
+  JSON file.
+- **Lighting diagrams.** Drag softboxes, umbrellas, strips, speedlights, ring lights, windows,
+  reflectors, V-flats and backdrops around a room the size of yours. Every light's distance to the
+  subject and its key-to-fill ratio (from power and the inverse-square law) update as you move
+  things. Lights can stay aimed at the subject automatically. Six classic setups to start from;
+  export as PNG, SVG or JSON. Works with the keyboard too.
+- **Calculators.** Exposure (equivalents, scene EVs, ND filters), depth of field and hyperfocal
+  distance, lens angle of view and "will this shot fit in my room", golden hour and sun direction,
+  sharp-star limits (NPF and 500 rules), flash guide numbers, print sizes, and time-lapse planning.
+  They remember your camera (14 bodies from APS-C to medium format).
+- **Library.** 867 searchable topics across genres, techniques, light, gear, editing, film,
+  video, business and famous photographers, plus the original home-studio guides to lighting
+  setups, poses, backdrops and gear.
 
-### 🎯 Equipment Assessment
+Plans and diagrams are stored in `localStorage` in your browser; nothing is sent anywhere. Back
+them up from the planner or the diagram page.
 
-- Canon EOS 550D (Rebel T2i) detailed specifications
-- Recommended lenses with use cases and price ranges
-- Essential accessories for home studio work
-- Budget-tier equipment recommendations ($0 - $1000+)
-- Equipment readiness scoring and next purchase recommendations
+## Run it
 
-### 💡 Lighting Setups
+Needs Node.js 22.
 
-- 12+ professional lighting configurations
-- Natural light techniques (window light, golden hour, overcast)
-- One-light setups (ring light, LED panels, bounce flash)
-- Two-light and multi-light configurations
-- Apartment-specific lighting guides by space size
-- Problem-solving for common lighting challenges
-- Noise limitation guidance for sound-sensitive apartments
-- Budget lighting options from free to professional
+```bash
+npm ci
+npm run dev        # http://localhost:3000
+```
 
-### 🎭 Poses & Posing Guide
+| Command                       | What it does                                                  |
+| ----------------------------- | ------------------------------------------------------------- |
+| `npm run dev`                 | Development server                                            |
+| `npm test`                    | Unit tests for the photo maths, planner and diagrams (Vitest) |
+| `npm run typecheck`           | TypeScript, no emit                                           |
+| `npm run lint`                | ESLint with the Next.js rules                                 |
+| `npm run build` / `npm start` | Production build (about 890 static pages) and server          |
 
-- 30+ flattering poses organized by genre:
-  - Portraits (headshots, classic, profile, 3/4 view)
-  - Couples photography
-  - Product photography
-  - Self-portraits
-  - Lifestyle photography
-- Genre-specific photography guides
-- Flattering tips for each pose
-- Focus point recommendations
-- Small space pose strategies
+## How it's built
 
-### 🎨 Backgrounds & Backdrops
-
-- 20+ backdrop options:
-  - Professional seamless backgrounds
-  - DIY backdrop tutorials with materials & instructions
-  - Natural apartment backgrounds
-  - Virtual/digital backgrounds
-- 6 detailed DIY backdrop guides
-- Space optimization tips
-- Furniture-as-props ideas
-
-### 📐 Space Planning
-
-- Apartment-specific setups (studio, 1-bed, 2-bed)
-- Equipment recommendations per space type
-- Equipment storage solutions
-- Natural light maximization strategies
-- Creative apartment furniture usage
-
-### 📋 Portfolio Shoot Planner
-
-- Interactive shoot planning tool
-- Select genre, apartment size, lighting, backgrounds, poses
-- Real-time plan summary
-- Export shoot plans as JSON
-- Recommended equipment lists
-
-## Tech Stack
-
-- **Framework**: Next.js 16 with TypeScript
-- **Styling**: Tailwind CSS
-- **Runtime**: Node.js
-- **Package Manager**: npm
-
-## Installation & Setup
-
-1. **Navigate to the project:**
-
-   ```bash
-   cd home-studio-app
-   ```
-
-2. **Install dependencies:**
-
-   ```bash
-   npm install
-   ```
-
-3. **Run development server:**
-
-   ```bash
-   npm run dev
-   ```
-
-4. **Open in browser:**
-   Navigate to [http://localhost:3000](http://localhost:3000)
-
-## Project Structure
+Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS 4.
 
 ```
 src/
-├── app/
-│   ├── page.tsx              # Home dashboard
-│   ├── equipment/page.tsx    # Equipment assessment
-│   ├── lighting/page.tsx     # Lighting setups
-│   ├── poses/page.tsx        # Poses guide
-│   ├── backgrounds/page.tsx  # Backgrounds & DIY
-│   ├── space-planning/page.tsx
-│   ├── shoot-planner/page.tsx
-│   ├── layout.tsx
-│   └── globals.css
-├── data/
-│   ├── equipment.ts
-│   ├── lighting.ts
-│   ├── poses.ts
-│   └── backgrounds.ts
-└── types/
-    └── index.ts
+  lib/photo/        exposure, optics (depth of field, angle of view, star rules, falloff),
+                    sun (sunrise equation, golden/blue hour), flash, print, time-lapse, cameras
+  lib/planner.ts    shoot plans as plain data: create, edit, duplicate, import/export
+  lib/diagram.ts    diagram model, presets, auto-aim, light report, import/export
+  lib/store.ts      localStorage state via useSyncExternalStore (no hydration mismatches)
+  lib/library.ts    reads src/content/library.json at build time
+  content/          the library: 867 topics as structured sections and Markdown
+  data/             curated studio guides: lighting setups, poses, backdrops, gear, shot lists
+  components/       tools, planner, diagram editor and SVG renderer, shared UI
+  app/              routes: /planner, /diagram, /tools/*, /learn, /learn/[slug], /studio/*
 ```
 
-## Quick Start
+The calculators are pure functions with tests against published reference values. Depth of field
+matches standard tables (50 mm, f/8, 3 m on full frame: 2.34 to 4.19 m), and sun times match
+published sunrise and sunset for London, New York and Sydney to within two minutes. Times are
+shown in the chosen place's time zone.
 
-1. **Review Equipment** - Check Canon 550D specs and lens recommendations
-2. **Plan Space** - Select your apartment size and layout
-3. **Choose Genre** - Pick portrait, product, couple, or lifestyle
-4. **Explore Lighting** - Select appropriate lighting setup
-5. **Browse Poses** - Find flattering poses for your genre
-6. **Select Background** - Choose or DIY your backdrop
-7. **Create Shoot Plan** - Export complete plan with equipment list
+### The library
 
-## Build Commands
+The app used to be about a thousand hand-written page components, many of them near-duplicates
+(`hdr-guide`, `hdr-photo`, `hdr-photography`, `hdr-techniques`). They were migrated once into
+`src/content/library.json`: each page's headings, text and data tables became structured
+sections, duplicates were merged, and placeholder mini-apps (sample clients, invoices, timers)
+were dropped, since the planner replaces them. Long-form Markdown notes, including the technique
+notes that used to live in `Photography/`, are attached to their topics. One template,
+`app/learn/[slug]/page.tsx`, renders every topic.
 
-```bash
-# Development
-npm run dev
+## Limits
 
-# Build
-npm run build
-
-# Production
-npm run start
-
-# Lint
-npm run lint
-```
-
-## Canon 550D in Home Studio
-
-The Canon 550D is ideal for apartment photography:
-
-- ✅ Lightweight & compact
-- ✅ Excellent 18MP sensor
-- ✅ Articulating screen
-- ✅ Full HD video capable
-- ✅ Reliable and affordable
-- ✅ Compatible with extensive lens ecosystem
-
-## Budget Tiers
-
-**Minimal ($100-200)** - Basic portrait setup
-**Starter ($200-500)** - Ring light + backdrop
-**Intermediate ($500-1000)** - Multi-light system
-
-## Space-Optimized Features
-
-- All poses adjusted for apartment constraints
-- Equipment recommendations for limited space
-- Noise-aware lighting guidance
-- Natural light utilization
-- DIY solutions with minimal materials
-- Furniture reuse strategies
-
----
-
-**Home Studio Photography Guide v1.0** - Optimize your apartment for photography.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Sun times use the sunrise equation, which is accurate to about a minute away from the poles.
+  Near the poles they can drift further, and midnight sun and polar night are reported as such.
+- The light report assumes lights of similar output and modifiers; treat its ratios as a
+  starting point and confirm with a meter or a test shot.
+- Data lives in one browser. Clearing site data deletes it, so use the backup buttons.

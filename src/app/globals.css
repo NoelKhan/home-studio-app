@@ -1,116 +1,76 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
-/* Light mode overrides */
-.light-mode {
-  --bg-primary: #f8fafc;
-  --bg-secondary: #e2e8f0;
-  --text-primary: #1e293b;
-  --text-secondary: #475569;
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-.light-mode body {
-  background: linear-gradient(to bottom right, #f8fafc, #e2e8f0) !important;
+:root {
+  color-scheme: dark;
 }
 
-.light-mode .bg-gradient-to-br.from-slate-900 {
-  background: linear-gradient(to bottom right, #f8fafc, #e2e8f0) !important;
+body {
+  @apply bg-zinc-950 text-zinc-100 antialiased;
 }
 
-.light-mode .bg-slate-700 {
-  background-color: #ffffff !important;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+/* Long-form library guides rendered from Markdown. */
+.prose-guide {
+  @apply text-[15px] leading-7 text-zinc-300;
+}
+.prose-guide h2 {
+  @apply mt-10 mb-3 text-xl font-semibold text-zinc-50;
+}
+.prose-guide h3 {
+  @apply mt-8 mb-2 text-lg font-semibold text-zinc-100;
+}
+.prose-guide h4 {
+  @apply mt-6 mb-2 font-semibold text-zinc-200;
+}
+.prose-guide p {
+  @apply my-3;
+}
+.prose-guide ul {
+  @apply my-3 list-disc space-y-1 pl-6;
+}
+.prose-guide ol {
+  @apply my-3 list-decimal space-y-1 pl-6;
+}
+.prose-guide strong {
+  @apply font-semibold text-zinc-100;
+}
+.prose-guide a {
+  @apply text-amber-300 underline underline-offset-4;
+}
+.prose-guide code {
+  @apply rounded bg-zinc-800 px-1.5 py-0.5 font-mono text-[13px] text-zinc-200;
+}
+.prose-guide pre {
+  @apply my-4 overflow-x-auto rounded-xl border border-zinc-800 bg-zinc-900 p-4 text-[13px] leading-6;
+}
+.prose-guide pre code {
+  @apply bg-transparent p-0;
+}
+.prose-guide table {
+  @apply my-4 w-full border-collapse text-sm;
+}
+.prose-guide th {
+  @apply border-b border-zinc-700 px-3 py-2 text-left font-semibold text-zinc-200;
+}
+.prose-guide td {
+  @apply border-b border-zinc-800 px-3 py-2 align-top;
+}
+.prose-guide hr {
+  @apply my-8 border-zinc-800;
+}
+.prose-guide blockquote {
+  @apply my-4 border-l-2 border-amber-400/60 pl-4 text-zinc-400;
 }
 
-.light-mode .bg-slate-800 {
-  background-color: #f1f5f9 !important;
-}
-
-.light-mode .bg-slate-900 {
-  background-color: #f8fafc !important;
-}
-
-.light-mode .text-white {
-  color: #1e293b !important;
-}
-
-.light-mode .text-gray-300,
-.light-mode .text-gray-400 {
-  color: #64748b !important;
-}
-
-.light-mode .border-slate-600,
-.light-mode .border-slate-700 {
-  border-color: #e2e8f0 !important;
-}
-
-.light-mode .bg-black.bg-opacity-50 {
-  background-color: rgba(255,255,255,0.9) !important;
-}
-
-/* Print styles */
 @media print {
-  nav, [class*="print-hidden"] {
-    display: none !important;
+  :root {
+    color-scheme: light;
   }
-
   body {
-    padding-top: 0 !important;
-    background: white !important;
-    color: black !important;
-  }
-
-  .bg-gradient-to-br,
-  .bg-slate-700,
-  .bg-slate-800,
-  .bg-slate-900 {
-    background: white !important;
-    color: black !important;
-  }
-
-  .text-white,
-  .text-gray-300,
-  .text-gray-400 {
-    color: black !important;
-  }
-
-  .border-slate-600,
-  .border-slate-700 {
-    border-color: #ddd !important;
-  }
-
-  .bg-blue-600,
-  .bg-purple-600,
-  .bg-pink-600,
-  .bg-green-600 {
-    background: #666 !important;
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
-  }
-
-  /* Print shoot plan nicely */
-  .shoot-plan-printable {
-    page-break-inside: avoid;
-  }
-
-  .shoot-plan-printable h2 {
-    border-bottom: 2px solid #333;
-    padding-bottom: 8px;
-  }
-
-  /* Hide interactive elements */
-  button:not(.print-button),
-  input,
-  select,
-  textarea {
-    display: none !important;
-  }
-
-  .print-button {
-    display: block !important;
-  }
-
-  /* Page breaks */
-  .page-break {
-    page-break-before: always;
+    @apply bg-white text-zinc-900;
   }
 }

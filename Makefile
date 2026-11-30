@@ -1,46 +1,34 @@
-.PHONY: help setup demo verify clean dev build
+.PHONY: help setup dev test check build start clean
 
 help:
-	@echo "Home Studio App - Makefile Commands"
-	@echo "===================================="
-	@echo "setup   - Install all dependencies"
-	@echo "demo    - Run home studio demos"
-	@echo "verify  - Verify setup"
-	@echo "dev     - Start development server"
-	@echo "build   - Build production app"
-	@echo "clean   - Clean generated files"
+	@echo "Home Studio"
+	@echo "  setup  - install dependencies (npm ci)"
+	@echo "  dev    - start the development server"
+	@echo "  test   - run the unit tests"
+	@echo "  check  - typecheck, lint and test"
+	@echo "  build  - production build"
+	@echo "  start  - serve the production build"
+	@echo "  clean  - remove build output"
 
 setup:
-	@echo "Setting up Home Studio App environment..."
-	pip install -r requirements.txt
-	npm install
-	@echo "✓ Setup complete!"
-
-demo:
-	@echo "Home Studio App features:"
-	@echo "  - Multi-track recording"
-	@echo "  - Audio effects processing"
-	@echo "  - MIDI support"
-	@echo "  - Project management"
-
-verify:
-	@echo "Verifying Home Studio App setup..."
-	@python3 -c "import librosa; print(f'librosa: {librosa.__version__}')"
-	@python3 -c "import soundfile; print('soundfile: OK')"
-	@node --version
-	@echo "✓ Verification complete!"
+	npm ci
 
 dev:
-	@echo "Starting development server..."
 	npm run dev
 
+test:
+	npm test
+
+check:
+	npm run typecheck
+	npm run lint
+	npm test
+
 build:
-	@echo "Building Home Studio App..."
 	npm run build
 
+start:
+	npm start
+
 clean:
-	@echo "Cleaning Home Studio App..."
-	find . -type d -name "__pycache__" -exec rm -rf {} + 2>/dev/null || true
-	find . -type f -name "*.pyc" -delete
-	rm -rf .next/ node_modules/ dist/
-	@echo "✓ Cleanup complete!"
+	rm -rf .next
