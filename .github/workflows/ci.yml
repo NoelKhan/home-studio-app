@@ -23,4 +23,10 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - run: bash .github/scripts/check-project.sh
+      - run: bash ci/run.sh --fast
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: ci-report
+          path: .ci/
+          if-no-files-found: ignore
